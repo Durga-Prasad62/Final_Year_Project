@@ -1,0 +1,177 @@
+.nearby-banks {
+    min-height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.nearby-content {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.nearby-content h1 {
+    text-align: center;
+    color: #e53935;
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem;
+}
+
+.search-section {
+    margin-bottom: 2rem;
+}
+
+.search-input {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    border: 2px solid #e53935;
+    border-radius: 8px;
+    outline: none;
+    transition: box-shadow 0.2s;
+}
+
+.search-input:focus {
+    box-shadow: 0 0 0 3px rgba(229, 57, 53, 0.2);
+}
+
+.blood-banks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.bank-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.bank-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.bank-header {
+    margin-bottom: 1.5rem;
+}
+
+.bank-header h2 {
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-size: 1.4rem;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.stars {
+    color: #ffd700;
+    font-size: 1.2rem;
+}
+
+.rating-value {
+    color: #333;
+    font-weight: bold;
+}
+
+.reviews {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.bank-details {
+    margin-bottom: 1.5rem;
+}
+
+.bank-details p {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.8rem;
+    color: #666;
+}
+
+.icon {
+    font-size: 1.2rem;
+}
+
+.services {
+    margin-bottom: 1.5rem;
+}
+
+.services h3 {
+    color: #333;
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+}
+
+.services-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.service-tag {
+    background-color: #f8f9fa;
+    color: #e53935;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    border: 1px solid #e53935;
+}
+
+.bank-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.directions-button,
+.call-button {
+    flex: 1;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.directions-button {
+    background-color: #f8f9fa;
+    color: #e53935;
+    border: 1px solid #e53935;
+}
+
+.directions-button:hover {
+    background-color: #e53935;
+    color: white;
+}
+
+.call-button {
+    background-color: #e53935;
+    color: white;
+}
+
+.call-button:hover {
+    background-color: #c62828;
+}
+
+@media (max-width: 768px) {
+    .nearby-content h1 {
+        font-size: 2rem;
+    }
+
+    .blood-banks-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bank-actions {
+        flex-direction: column;
+    }
+} 
